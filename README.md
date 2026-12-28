@@ -1,25 +1,23 @@
-# 🛡️ SOC Mentor — 0-dan SOC Analitikə (Azərbaycanca)
+# 🛡️ SOC Mentor
 
-İnteraktiv, oflayn işləyən öyrənmə proqramı — səni **sıfırdan** SOC (Security Operations Center) analitik səviyyəsinə aparır. Sistem, şəbəkə, red team / blue team, loglar, SIEM, forensika və daha çoxunu əhatə edir.
+An offline, interactive training app that takes a learner from zero to SOC (Security Operations Center) analyst level.
+The content is in Azerbaijani ([original README](README.az.md)). I built it by directing Claude Code: I planned the modules, reviewed the questions and tested the app.
 
-## Necə istifadə etməli
+## What's inside
 
-`soc-mentor/index.html` faylını istənilən müasir brauzerdə aç. Quraşdırma, internet və ya server lazım deyil — hər şey lokal işləyir. Proqres brauzerin yaddaşında (localStorage) saxlanır.
+- **L1 Junior SOC Analyst (11 modules):** security basics, Windows, Linux, networking (OSI/TCP-IP, DNS, HTTP/TLS, email), threats and malware, cryptography, logging and SIEM, alert triage, incident response basics
+- **L2 SOC Analyst II / Incident Responder (7 modules):** Wireshark, Active Directory attacks, malware triage, threat intelligence, detection engineering (Sigma), IR playbooks and phishing
+- **L3 Senior / Threat Hunter / DFIR (4 modules):** threat hunting, disk and memory forensics, reverse engineering, purple team
 
-## Quruluş
+Each module has theory, a quiz with hundreds of practice questions across the app (80% pass mark), hands-on tasks on real log scenarios, and each level ends with a final exam.
 
-Proqram 3 səviyyəyə bölünüb:
+Extras: interview questions, homelab guide, certifications, port and Event ID reference, glossary, full-text search.
 
-- **L1 — Junior SOC Analitik (11 modul):** kibertəhlükəsizlik əsasları, kompüter/OS, Windows, Linux, şəbəkə (OSI/TCP-IP, DNS, HTTP/TLS, email), təhdidlər & malware, kriptografiya, loglama & SIEM, alert triage, incident response əsasları. **Bu səviyyəni bitirəndə ilk SOC işinə müraciət edə bilərsən.**
-- **L2 — SOC Analitik II / Incident Responder (7 modul):** paket analizi (Wireshark), Active Directory hücumları, Linux/web dərin təhlil, malware triage, threat intelligence, detection engineering (Sigma), IR playbook-ları & phishing.
-- **L3 — Senior / Threat Hunter / DFIR (4 modul):** threat hunting, disk & yaddaş forensikası, malware reverse engineering, purple team & SOC idarəçiliyi.
+## Run it
 
-**Cəmi:** 22 modul · 91 dərs · ~400 sual · 87 praktiki tapşırıq.
+Open `index.html` in any modern browser. No install, internet or server needed; progress is saved in the browser (localStorage).
+The `android/` folder wraps it as an Android app.
 
-Hər modulda: 📘 **Nəzəriyyə** → ❓ **Suallar** (keçid balı 80%) → 🛠️ **Praktika** (real log/ssenari tapşırıqları). Hər səviyyənin sonunda **Yekun İmtahan** var.
+## Ethics
 
-Əlavələr: müsahibə sualları, ev laboratoriyası (homelab) bələdçisi, resurslar & sertifikatlar, port/Event ID arayış cədvəli, lüğət və tam mətn axtarışı.
-
-## Etika
-
-Buradakı bütün hücum texnikaları yalnız **öz laboratoriyanda və icazəli təlim platformalarında** (TryHackMe, PortSwigger, LetsDefend və s.) öyrənmək üçündür. İcazəsiz sistemə müdaxilə qanunla cəzalandırılır.
+All attack techniques are for your own lab and authorized training platforms only (TryHackMe, PortSwigger, LetsDefend and similar).
